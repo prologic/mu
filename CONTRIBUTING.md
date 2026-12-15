@@ -1,6 +1,6 @@
 # Contributing to Mu (µ)
 
-Thanks for your interest in Mu. This GitHub repository is a **docs-only mirror**. The source-of-truth repository (including all code and development workflows) is hosted at:
+Thanks for your interest in Mu. This GitHub repository is a **pointer** to the project, not a copy of it. The source-of-truth repository (including all code and development workflows) is hosted at:
 
 `https://git.mills.io/prologic/mu`
 
@@ -15,11 +15,7 @@ Please open issues and pull requests on the source-of-truth repository:
 
 ## What belongs here
 
-This GitHub mirror is intentionally limited to:
-
-- User-facing documentation
-- A small selection of examples
-- GitHub-specific community guidance
+Nothing but where to find µ. The documentation lives at https://mu-lang.dev/, where it is kept current with each release.
 
 If you want to propose changes to the language, runtime, or tooling, please do so in the source-of-truth repo.
 

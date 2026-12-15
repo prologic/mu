@@ -6,35 +6,28 @@
   <strong>minimal • expressive • self-hostable</strong>
 </p>
 
-**This GitHub repo is a documentation mirror.**
-The source-of-truth repository (including all implementation code) lives at `https://git.mills.io/prologic/mu`.
+Mu (µ) is a minimal, dynamically typed programming language with a small,
+self-hostable core: an interpreter, a native compiler for linux and macOS on
+amd64 and arm64 with no toolchain needed, and a compiler written in µ that
+builds itself.
 
-Mu (µ) is a minimal, dynamically-typed programming language with a small, self-hostable core. It emphasizes clarity, explicitness, and predictable semantics while remaining small enough to understand end-to-end.
+**µ does not live on GitHub.** This repository only points the way:
 
-## Why this repo exists
+| | |
+|---|---|
+| Website | [mu-lang.dev](https://mu-lang.dev/) |
+| Try it in the browser | [play.mu-lang.dev](https://play.mu-lang.dev/) |
+| The language on one page | [mu-lang.dev/guide.html](https://mu-lang.dev/guide.html) |
+| Standard library reference | [doc.mu-lang.dev](https://doc.mu-lang.dev/) |
+| Source, issues and pull requests | [git.mills.io/prologic/mu](https://git.mills.io/prologic/mu) |
+| Releases (binaries, signed checksums) | [git.mills.io/prologic/mu/releases](https://git.mills.io/prologic/mu/releases) |
 
-This branch is intentionally **docs-only** to keep GitHub as a social presence for the project without exposing source code here. It contains:
+```bash
+go install git.mills.io/prologic/mu/cmd/mu@latest
+```
 
-- Tailored README, contributing guidance, and license note.
-- A curated selection of user-facing documentation.
-- A handful of example programs to get a feel for Mu.
-
-If you want the compiler, VM, REPL, or any source code, head to `https://git.mills.io/prologic/mu`.
-
-## Start here
-
-- `docs/GettingStarted.md` for a quick tour.
-- `docs/Specification.md` for the language reference.
-- `docs/Grammar.md` for the EBNF grammar.
-- `docs/Roadmap.md` for the self-hosting plan.
-- `examples/` for runnable sample programs.
-
-## Contributing
-
-Please file issues and pull requests against the source-of-truth repository on `https://git.mills.io/prologic/mu`.
-`git.mills.io` supports GitHub auth, so you can sign in with your GitHub account there.
-
-See `CONTRIBUTING.md` for details.
+`git.mills.io` accepts a GitHub sign-in, so you can open issues and pull
+requests there with your GitHub account. See `CONTRIBUTING.md`.
 
 ## License
 
